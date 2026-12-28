@@ -6,7 +6,7 @@
 
 [LinkedIn](https://www.linkedin.com/in/yihsuan-huang-923a05310/) · [Research Publication](https://doi.org/10.1063/5.0235710)
 
-## FROM LEGACY SYSTEMS TO AI ENGINEERING
+# FROM LEGACY SYSTEMS TO AI ENGINEERING
 
 ### Each result revealed a new challenge.
 
@@ -41,18 +41,18 @@
 
 ### LANL MS3 integrates the latest LANL Truchas solver with the laboratory's existing rheological and fluid–structure interaction extensions. Numerical benchmark cases are part of the development workflow; validation of the integrated solver remains ongoing.
 
-## SLIDER SERIES
+# SLIDER SERIES
 
 - [Truchas Slider](https://github.com/slider60213/Truchas-Slider)
 - [Price Slider](https://github.com/slider60213/PriceSlider)
 - [Icon Slider](https://github.com/slider60213/Icon-Slider)
 
-## GAMES
+# GAMES
 
 - [Game Development Practice](https://github.com/slider60213/game-development-practice)
 - [Slay the Spire 2 Mod Customization](https://github.com/slider60213/Slay-The-Spire-2-Mods-My-favorite-) (original mod creators credited in the repository).
 
-## OTHER PROJECTS
+# OTHER PROJECTS
 
 - [MATLAB GMV Plotter](https://github.com/slider60213/Truchas-Lab/releases/tag/GMV_PLOTTER)
 - [Truchas Research Notes](https://github.com/slider60213/Truchas-notes-auto-sync-Public-)
