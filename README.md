@@ -38,17 +38,11 @@ LANL MS3 integrates the latest LANL Truchas solver with the laboratory's existin
 
 [Read the complete development journey →](https://github.com/slider60213/Truchas-notes-auto-sync-Public-#development-journey-2026)
 
-## EXTENDING THE SAME APPROACH TO EVERYDAY PRODUCTS
+## SLIDER SERIES
 
-<p align="center">
-<img src="assets/05-price-slider.png" width="600" alt="SMARTER SPENDING - C: Price comparison and spending were fragmented; A: Design an integrated tracking &amp; comparison app"><br>
-<a href="https://github.com/slider60213/PriceSlider"><img src="assets/05-price-slider-result.png" width="600" alt="R: Price Slider - Price Slider repository"></a>
-</p>
-
-<p align="center">
-<img src="assets/06-icon-slider.png" width="600" alt="PERSONALIZATION - C: Limited control over Android app icons; A: Develop a dedicated icon customization tool"><br>
-<a href="https://github.com/slider60213/Icon-Slider"><img src="assets/06-icon-slider-result.png" width="600" alt="R: Icon Slider - Icon Slider repository"></a>
-</p>
+- [Truchas Slider](https://github.com/slider60213/Truchas-Slider)
+- [Price Slider](https://github.com/slider60213/PriceSlider)
+- [Icon Slider](https://github.com/slider60213/Icon-Slider)
 
 ## OTHER PROJECTS
 

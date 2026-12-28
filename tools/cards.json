@@ -42,27 +42,5 @@
     "label": "Truchas Slider repository",
     "accent": "#B66C13",
     "light": "#FFF2D9"
-  },
-  {
-    "id": "05-price-slider",
-    "title": "SMARTER SPENDING",
-    "c": "Price comparison and spending were fragmented",
-    "a": "Design an integrated tracking & comparison app",
-    "r": "Price Slider",
-    "link": "https://github.com/slider60213/PriceSlider",
-    "label": "Price Slider repository",
-    "accent": "#126754",
-    "light": "#E1F1EA"
-  },
-  {
-    "id": "06-icon-slider",
-    "title": "PERSONALIZATION",
-    "c": "Limited control over Android app icons",
-    "a": "Develop a dedicated icon customization tool",
-    "r": "Icon Slider",
-    "link": "https://github.com/slider60213/Icon-Slider",
-    "label": "Icon Slider repository",
-    "accent": "#475569",
-    "light": "#E8EDF3"
   }
 ]

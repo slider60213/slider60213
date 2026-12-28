@@ -42,20 +42,20 @@ function Arrow($g,[int]$top,[int]$bottom){
 }
 foreach($card in $cards){
   $n=[int]$card.id.Substring(0,2)
-  $leading=if($n -in @(2,3,4)){40}else{0}
-  $canvas=NewCanvas (350+$leading);$bmp=$canvas[0];$g=$canvas[1]
-  if($leading){Arrow $g 0 38}
+  $leading=if($n -gt 1){54}else{0}
+  $canvas=NewCanvas (304+$leading);$bmp=$canvas[0];$g=$canvas[1]
+  if($leading){Arrow $g 6 46}
   $y=8+$leading
   Rounded $g 16 $y 728 158 26 $card.light $card.accent
   T $g ($card.id.Substring(0,2)+'  '+$card.title) 40 ($y+3) 680 49 30 $card.accent $true
   T $g 'C' 42 ($y+54) 55 88 49 $card.accent $true $true
   T $g $card.c 112 ($y+50) 600 100 36 '#172B42'
-  Arrow $g ($y+160) ($y+196)
-  $ay=$y+198
+
+  $ay=$y+170
   Rounded $g 16 $ay 728 122 26 $card.light $card.accent
   T $g 'A' 42 ($ay+10) 55 102 49 $card.accent $true $true
   T $g $card.a 112 ($ay+9) 600 104 36 '#172B42'
-  Arrow $g ($ay+124) ($ay+144)
+
   $bmp.Save((Join-Path $assets ($card.id+'.png')),[Drawing.Imaging.ImageFormat]::Png);$g.Dispose();$bmp.Dispose()
   $canvas=NewCanvas 136;$bmp=$canvas[0];$g=$canvas[1]
   Rounded $g 16 3 728 130 26 $card.accent $card.accent
