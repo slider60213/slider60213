@@ -2,15 +2,42 @@
 
 **Scientific Computing · Software Engineering · AI-Assisted Product Development · Gamer**
 
-### Created to document legacy CFD modernization (00-03), this GitHub account began with Obsidian-synced research notes and grew into a portfolio of cross-platform tools and AI-assisted development.
+Created to document legacy CFD modernization (00-03), this GitHub account began with Obsidian-synced research notes and grew into a portfolio of cross-platform tools and AI-assisted development.
 
-[LinkedIn](https://www.linkedin.com/in/yihsuan-huang-923a05310/) · [Research Publication](https://doi.org/10.1063/5.0235710)
+[LinkedIn](https://www.linkedin.com/in/yihsuan-huang-923a05310/) · First author: [A novel rigid-fluid method for landslide tsunami modeling](https://doi.org/10.1063/5.0235710), *Physics of Fluids* (2024, published as Yi-Xuan Huang).
+
+# SLIDER SERIES
+
+## Truchas Slider
+
+<p align="center"><img src="assets/home/truchas-slider-results.jpg" width="1000" alt="Truchas Slider Android Results interface: 3D fluid simulation, view controls and playback timeline"></p>
+
+Set up CFD cases, inspect computational meshes and visualize 3D simulation results through a graphical interface.
+
+[Project](https://github.com/slider60213/Truchas-Slider) · [App demonstration](https://github.com/user-attachments/assets/dbea3a65-cf09-451e-83f4-a927057e5f8f) · [Latest release](https://github.com/slider60213/Truchas-Slider/releases/latest)
+
+<table width="100%">
+<tr>
+<td width="50%" align="center" valign="top">
+<h3>Price Slider</h3>
+<img src="assets/home/price-slider-home.png" width="212" alt="Price Slider home screen, daily budget and purchase records">
+<p>Track spending, record purchases and compare unit prices.</p>
+<p><a href="https://github.com/slider60213/PriceSlider">Project</a> · <a href="https://slider60213.github.io/PriceSlider/">Web app</a> · <a href="https://github.com/slider60213/PriceSlider/releases/latest">Latest APK</a></p>
+</td>
+<td width="50%" align="center" valign="top">
+<h3>Icon Slider</h3>
+<img src="assets/home/icon-slider-preview.png" width="178" alt="Icon Slider live home-screen preview with individual app icon color and size controls">
+<p>Customize Android app icons with a live home-screen preview.</p>
+<p><a href="https://github.com/slider60213/Icon-Slider">Project</a> · <a href="https://github.com/slider60213/Icon-Slider/releases/latest">Latest APK</a></p>
+</td>
+</tr>
+</table>
 
 # FROM LEGACY SYSTEMS TO AI ENGINEERING
 
-### Each result revealed a new challenge.
+Each result revealed a new challenge.
 
-#### **C** = Challenge · **A** = Action · **R** = Result (select to open repository or release)
+**C** = Challenge · **A** = Action · **R** = Result (select to open repository or release)
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/00-project-origins-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/00-project-origins-light-compact.svg"><img src="assets/00-project-origins-light-compact.svg" width="1000" alt="PROJECT ORIGINS - C: Need to document the modernization work (01-03); A: Learn GitHub and Obsidian to track progress"></picture><br>
@@ -37,15 +64,9 @@
 <a href="https://github.com/slider60213/Truchas-Slider"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/04-ai-adaptation-result-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/04-ai-adaptation-result-light-compact.svg"><img src="assets/04-ai-adaptation-result-light-compact.svg" width="1000" alt="R: LANL MS3 + new Truchas Slider - Truchas Slider repository"></picture></a>
 </p>
 
-### Truchas 2.0.0 and 2.5.3 are laboratory solver versions, not Slider app releases. The first migration made 2.0.0 portable. The second made 2.5.3 editable and recompilable in 64-bit. The 2.5.3 release documents the LXD environment; research source code is not publicly distributed there.
+Truchas 2.0.0 and 2.5.3 are laboratory solver versions, not Slider app releases. The first migration made 2.0.0 portable. The second made 2.5.3 editable and recompilable in 64-bit. The 2.5.3 release documents the LXD environment; research source code is not publicly distributed there.
 
-### LANL MS3 integrates the latest LANL Truchas solver with the laboratory's existing rheological and fluid–structure interaction extensions. Numerical benchmark cases are part of the development workflow; validation of the integrated solver remains ongoing.
-
-# SLIDER SERIES
-
-- [Truchas Slider](https://github.com/slider60213/Truchas-Slider)
-- [Price Slider](https://github.com/slider60213/PriceSlider)
-- [Icon Slider](https://github.com/slider60213/Icon-Slider)
+LANL MS3 integrates the latest LANL Truchas solver with the laboratory's existing rheological and fluid–structure interaction extensions. Numerical benchmark cases are part of the development workflow; validation of the integrated solver remains ongoing.
 
 # GAMES
 
