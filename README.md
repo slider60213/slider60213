@@ -2,7 +2,7 @@
 
 **Scientific Computing · Software Engineering · AI-Assisted Product Development**
 
-### I modernize scientific software and build practical tools that make complex workflows easier to use.
+### Modernized legacy CFD solvers and delivered cross-platform tools for simulation and everyday workflows.
 
 [LinkedIn](https://www.linkedin.com/in/yihsuan-huang-923a05310/) · [Research Publication](https://doi.org/10.1063/5.0235710)
 
