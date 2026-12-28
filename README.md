@@ -12,22 +12,48 @@ Each result revealed a new challenge.
 
 **C** = Challenge · **A** = Action · **R** = Result (select to open repository or release)
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/00-project-origins-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/00-project-origins-light-compact.svg"><img src="assets/00-project-origins-light-compact.svg" width="1000" alt="PROJECT ORIGINS - C: Need to document the modernization work (01-03); A: Learn GitHub and Obsidian to track progress"></picture><br>
-<a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/00-project-origins-result-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/00-project-origins-result-light-compact.svg"><img src="assets/00-project-origins-result-light-compact.svg" width="1000" alt="R: Public Truchas development notes - Obsidian-synced repository"></picture></a>
-<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/01-legacy-modernization-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/01-legacy-modernization-light-compact.svg"><img src="assets/01-legacy-modernization-light-compact.svg" width="1000" alt="LEGACY MODERNIZATION - C: Lab-only Lahey Fortran &amp; legacy libraries; A: Rebuild dependencies in WSL + LXD"></picture><br>
-<a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Truchas-WSL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/01-legacy-modernization-result-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/01-legacy-modernization-result-light-compact.svg"><img src="assets/01-legacy-modernization-result-light-compact.svg" width="1000" alt="R: Truchas 2.0.0 on modern PCs - Historical WSL/LXD release"></picture></a>
-<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/02-user-accessibility-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/02-user-accessibility-light-compact.svg"><img src="assets/02-user-accessibility-light-compact.svg" width="1000" alt="USER ACCESSIBILITY - C: Complex WSL + LXD setup and operation; A: Build an integrated graphical interface"></picture><br>
-<a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Trucahs_Slider"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/02-user-accessibility-result-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/02-user-accessibility-result-light-compact.svg"><img src="assets/02-user-accessibility-result-light-compact.svg" width="1000" alt="R: First Truchas Slider - Original GUI release"></picture></a>
-<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/03-source-modernization-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/03-source-modernization-light-compact.svg"><img src="assets/03-source-modernization-light-compact.svg" width="1000" alt="SOURCE CODE MODERNIZATION - C: Lab relied on 32-bit Truchas 2.5.3; A: Migrate, compile and verify editable code"></picture><br>
-<a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Truchas-WSL-LXD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/03-source-modernization-result-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/03-source-modernization-result-light-compact.svg"><img src="assets/03-source-modernization-result-light-compact.svg" width="1000" alt="R: 64-bit Truchas 2.5.3 - Historical 2.5.3 container release"></picture></a>
-<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/04-ai-adaptation-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/04-ai-adaptation-light-compact.svg"><img src="assets/04-ai-adaptation-light-compact.svg" width="1000" alt="AI-DRIVEN ADAPTATION - C: AI outpaced six months of manual work (00-03); A: Adopt AI-assisted solver and product development"></picture><br>
-<a href="https://github.com/slider60213/Truchas-Slider"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/04-ai-adaptation-result-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/04-ai-adaptation-result-light-compact.svg"><img src="assets/04-ai-adaptation-result-light-compact.svg" width="1000" alt="R: LANL MS3 + new Truchas Slider - Truchas Slider repository"></picture></a>
-</p>
+<table width="100%">
+<tr><td colspan="2" width="1000"><strong>00. PROJECT ORIGINS</strong></td></tr>
+<tr><td width="50" align="center"><strong>C</strong></td><td width="950">Need to document the modernization work (01-03)</td></tr>
+<tr><td align="center"><strong>A</strong></td><td>Learn GitHub and Obsidian to track progress</td></tr>
+<tr><td align="center"><strong>R</strong></td><td><strong><a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-">Public Truchas development notes &#8599;</a></strong></td></tr>
+</table>
+
+<p align="center">&#8595;</p>
+
+<table width="100%">
+<tr><td colspan="2" width="1000"><strong>01. LEGACY MODERNIZATION</strong></td></tr>
+<tr><td width="50" align="center"><strong>C</strong></td><td width="950">Lab-only Lahey Fortran &amp; legacy libraries</td></tr>
+<tr><td align="center"><strong>A</strong></td><td>Rebuild dependencies in WSL + LXD</td></tr>
+<tr><td align="center"><strong>R</strong></td><td><strong><a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Truchas-WSL">Truchas 2.0.0 on modern PCs &#8599;</a></strong></td></tr>
+</table>
+
+<p align="center">&#8595;</p>
+
+<table width="100%">
+<tr><td colspan="2" width="1000"><strong>02. USER ACCESSIBILITY</strong></td></tr>
+<tr><td width="50" align="center"><strong>C</strong></td><td width="950">Complex WSL + LXD setup and operation</td></tr>
+<tr><td align="center"><strong>A</strong></td><td>Build an integrated graphical interface</td></tr>
+<tr><td align="center"><strong>R</strong></td><td><strong><a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Trucahs_Slider">First Truchas Slider &#8599;</a></strong></td></tr>
+</table>
+
+<p align="center">&#8595;</p>
+
+<table width="100%">
+<tr><td colspan="2" width="1000"><strong>03. SOURCE CODE MODERNIZATION</strong></td></tr>
+<tr><td width="50" align="center"><strong>C</strong></td><td width="950">Lab relied on 32-bit Truchas 2.5.3</td></tr>
+<tr><td align="center"><strong>A</strong></td><td>Migrate, compile and verify editable code</td></tr>
+<tr><td align="center"><strong>R</strong></td><td><strong><a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Truchas-WSL-LXD">64-bit Truchas 2.5.3 &#8599;</a></strong></td></tr>
+</table>
+
+<p align="center">&#8595;</p>
+
+<table width="100%">
+<tr><td colspan="2" width="1000"><strong>04. AI-DRIVEN ADAPTATION</strong></td></tr>
+<tr><td width="50" align="center"><strong>C</strong></td><td width="950">AI outpaced six months of manual work (00-03)</td></tr>
+<tr><td align="center"><strong>A</strong></td><td>Adopt AI-assisted solver and product development</td></tr>
+<tr><td align="center"><strong>R</strong></td><td><strong><a href="https://github.com/slider60213/Truchas-Slider">LANL MS3 + new Truchas Slider &#8599;</a></strong></td></tr>
+</table>
 
 Truchas 2.0.0 and 2.5.3 are laboratory solver versions, not Slider app releases. The first migration made 2.0.0 portable. The second made 2.5.3 editable and recompilable in 64-bit. The 2.5.3 release documents the LXD environment; research source code is not publicly distributed there.
 
