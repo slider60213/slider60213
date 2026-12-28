@@ -2,41 +2,39 @@
 
 **Scientific Computing · Software Engineering · AI-Assisted Product Development**
 
-I modernize scientific software and build practical tools that make complex workflows easier to use.
+### I modernize scientific software and build practical tools that make complex workflows easier to use.
 
 [LinkedIn](https://www.linkedin.com/in/yihsuan-huang-923a05310/) · [Research Publication](https://doi.org/10.1063/5.0235710)
 
 ## FROM LEGACY SYSTEMS TO AI ENGINEERING
 
-Each result revealed a new challenge. Select a colored R (Result) node to open its repository or historical release.
+### Each result revealed a new challenge.
 
-**C** = Challenge · **A** = Action · **R** = Result
+#### **C** = Challenge · **A** = Action · **R** = Result (select to open repository or release)
 
-Truchas 2.0.0 and 2.5.3 are distinct laboratory solver versions, not Slider app release numbers. The first migration made 2.0.0 portable. The second addressed the actively used 32-bit 2.5.3 solver and researchers' need to modify and recompile its source.
+### Truchas 2.0.0 and 2.5.3 are laboratory solver versions, not Slider app releases. The first migration made 2.0.0 portable. The second made 2.5.3 editable and recompilable in 64-bit.
 
 <p align="center">
-<img src="assets/01-legacy-modernization.png" width="600" alt="LEGACY MODERNIZATION - C: Lab-only Lahey Fortran &amp; legacy libraries; A: Rebuild dependencies in WSL + LXD"><br>
-<a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Truchas-WSL"><img src="assets/01-legacy-modernization-result.png" width="600" alt="R: Truchas 2.0.0 on modern PCs - Historical WSL/LXD release"></a>
+<picture><img src="assets/01-legacy-modernization.png" width="1000" alt="LEGACY MODERNIZATION - C: Lab-only Lahey Fortran &amp; legacy libraries; A: Rebuild dependencies in WSL + LXD"></picture><br>
+<a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Truchas-WSL"><img src="assets/01-legacy-modernization-result.png" width="1000" alt="R: Truchas 2.0.0 on modern PCs - Historical WSL/LXD release"></a>
 </p>
 
 <p align="center">
-<img src="assets/02-user-accessibility.png" width="600" alt="USER ACCESSIBILITY - C: Complex installation and simulation workflows; A: Build an integrated graphical interface"><br>
-<a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Trucahs_Slider"><img src="assets/02-user-accessibility-result.png" width="600" alt="R: First Truchas Slider - Original GUI release"></a>
+<picture><img src="assets/02-user-accessibility.png" width="1000" alt="USER ACCESSIBILITY - C: Complex setup and simulation workflows; A: Build an integrated graphical interface"></picture><br>
+<a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Trucahs_Slider"><img src="assets/02-user-accessibility-result.png" width="1000" alt="R: First Truchas Slider - Original GUI release"></a>
 </p>
 
 <p align="center">
-<img src="assets/03-source-modernization.png" width="600" alt="SOURCE CODE MODERNIZATION - C: Research still relied on 32-bit Truchas 2.5.3; A: Migrate and verify editable, recompilable code"><br>
-<a href="https://github.com/slider60213/Truchas-Lab/tree/main/2.5.3"><img src="assets/03-source-modernization-result.png" width="600" alt="R: 64-bit Truchas 2.5.3 - Truchas 2.5.3 research documentation"></a>
+<picture><img src="assets/03-source-modernization.png" width="1000" alt="SOURCE CODE MODERNIZATION - C: Lab relied on 32-bit Truchas 2.5.3; A: Migrate, compile and verify editable code"></picture><br>
+<a href="https://github.com/slider60213/Truchas-Lab/tree/main/2.5.3"><img src="assets/03-source-modernization-result.png" width="1000" alt="R: 64-bit Truchas 2.5.3 - Truchas 2.5.3 research documentation"></a>
 </p>
 
 <p align="center">
-<img src="assets/04-ai-adaptation.png" width="600" alt="AI-DRIVEN ADAPTATION - C: AI outpaced six months of manual work; A: Adopt AI-assisted solver &amp; product engineering"><br>
-<a href="https://github.com/slider60213/Truchas-Slider"><img src="assets/04-ai-adaptation-result.png" width="600" alt="R: LANL MS3 + next-generation Truchas Slider - Truchas Slider repository"></a>
+<picture><img src="assets/04-ai-adaptation.png" width="1000" alt="AI-DRIVEN ADAPTATION - C: AI outpaced six months of manual work; A: Adopt AI-assisted solver and product development"></picture><br>
+<a href="https://github.com/slider60213/Truchas-Slider"><img src="assets/04-ai-adaptation-result.png" width="1000" alt="R: LANL MS3 + new Truchas Slider - Truchas Slider repository"></a>
 </p>
 
-LANL MS3 integrates the latest LANL Truchas solver with the laboratory's existing rheological and fluid–structure interaction extensions. Numerical benchmark cases are part of the development workflow; validation of the integrated solver remains ongoing.
-
-[Read the complete development journey →](https://github.com/slider60213/Truchas-notes-auto-sync-Public-#development-journey-2026)
+### LANL MS3 integrates the latest LANL Truchas solver with the laboratory's existing rheological and fluid–structure interaction extensions. Numerical benchmark cases are part of the development workflow; validation of the integrated solver remains ongoing.
 
 ## SLIDER SERIES
 
