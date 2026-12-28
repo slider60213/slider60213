@@ -8,27 +8,31 @@ I modernize scientific software and build practical tools that make complex work
 
 ## FROM LEGACY SYSTEMS TO AI ENGINEERING
 
-Each result revealed a new challenge. Click any card to explore the corresponding repository or historical release.
+Each result revealed a new challenge. Select a colored R (Result) node to open its repository or historical release.
 
 **C** = Challenge · **A** = Action · **R** = Result
 
 Truchas 2.0.0 and 2.5.3 are distinct laboratory solver versions, not Slider app release numbers. The first migration made 2.0.0 portable. The second addressed the actively used 32-bit 2.5.3 solver and researchers' need to modify and recompile its source.
 
-[![LEGACY MODERNIZATION; Challenge: Lab-only Lahey Fortran & legacy libraries; Action: Rebuild dependencies in WSL + LXD; Result: Truchas 2.0.0 on modern PCs](assets/01-legacy-modernization.png)](https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Truchas-WSL)
+<p align="center">
+<img src="assets/01-legacy-modernization.png" width="600" alt="LEGACY MODERNIZATION - C: Lab-only Lahey Fortran &amp; legacy libraries; A: Rebuild dependencies in WSL + LXD"><br>
+<a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Truchas-WSL"><img src="assets/01-legacy-modernization-result.png" width="600" alt="R: Truchas 2.0.0 on modern PCs - Historical WSL/LXD release"></a>
+</p>
 
-[Historical WSL/LXD release →](https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Truchas-WSL)
+<p align="center">
+<img src="assets/02-user-accessibility.png" width="600" alt="USER ACCESSIBILITY - C: Complex installation and simulation workflows; A: Build an integrated graphical interface"><br>
+<a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Trucahs_Slider"><img src="assets/02-user-accessibility-result.png" width="600" alt="R: First Truchas Slider - Original GUI release"></a>
+</p>
 
-[![USER ACCESSIBILITY; Challenge: Complex installation and simulation workflows; Action: Build an integrated graphical interface; Result: First Truchas Slider](assets/02-user-accessibility.png)](https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Trucahs_Slider)
+<p align="center">
+<img src="assets/03-source-modernization.png" width="600" alt="SOURCE CODE MODERNIZATION - C: Research still relied on 32-bit Truchas 2.5.3; A: Migrate and verify editable, recompilable code"><br>
+<a href="https://github.com/slider60213/Truchas-Lab/tree/main/2.5.3"><img src="assets/03-source-modernization-result.png" width="600" alt="R: 64-bit Truchas 2.5.3 - Truchas 2.5.3 research documentation"></a>
+</p>
 
-[Original GUI release →](https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Trucahs_Slider)
-
-[![SOURCE CODE MODERNIZATION; Challenge: Research still relied on 32-bit Truchas 2.5.3; Action: Migrate and verify editable, recompilable code; Result: 64-bit Truchas 2.5.3](assets/03-source-modernization.png)](https://github.com/slider60213/Truchas-Lab/tree/main/2.5.3)
-
-[Truchas 2.5.3 research documentation →](https://github.com/slider60213/Truchas-Lab/tree/main/2.5.3)
-
-[![AI-DRIVEN ADAPTATION; Challenge: AI outpaced six months of manual work; Action: Adopt AI-assisted solver & product engineering; Result: LANL MS3 + next-generation Truchas Slider](assets/04-ai-adaptation.png)](https://github.com/slider60213/Truchas-Slider)
-
-[Truchas Slider repository →](https://github.com/slider60213/Truchas-Slider)
+<p align="center">
+<img src="assets/04-ai-adaptation.png" width="600" alt="AI-DRIVEN ADAPTATION - C: AI outpaced six months of manual work; A: Adopt AI-assisted solver &amp; product engineering"><br>
+<a href="https://github.com/slider60213/Truchas-Slider"><img src="assets/04-ai-adaptation-result.png" width="600" alt="R: LANL MS3 + next-generation Truchas Slider - Truchas Slider repository"></a>
+</p>
 
 LANL MS3 integrates the latest LANL Truchas solver with the laboratory's existing rheological and fluid–structure interaction extensions. Numerical benchmark cases are part of the development workflow; validation of the integrated solver remains ongoing.
 
@@ -36,13 +40,15 @@ LANL MS3 integrates the latest LANL Truchas solver with the laboratory's existin
 
 ## EXTENDING THE SAME APPROACH TO EVERYDAY PRODUCTS
 
-[![SMARTER SPENDING; Challenge: Price comparison and spending were fragmented; Action: Design an integrated tracking & comparison app; Result: Price Slider](assets/05-price-slider.png)](https://github.com/slider60213/PriceSlider)
+<p align="center">
+<img src="assets/05-price-slider.png" width="600" alt="SMARTER SPENDING - C: Price comparison and spending were fragmented; A: Design an integrated tracking &amp; comparison app"><br>
+<a href="https://github.com/slider60213/PriceSlider"><img src="assets/05-price-slider-result.png" width="600" alt="R: Price Slider - Price Slider repository"></a>
+</p>
 
-[Price Slider repository →](https://github.com/slider60213/PriceSlider)
-
-[![PERSONALIZATION; Challenge: Limited control over Android app icons; Action: Develop a dedicated icon customization tool; Result: Icon Slider](assets/06-icon-slider.png)](https://github.com/slider60213/Icon-Slider)
-
-[Icon Slider repository →](https://github.com/slider60213/Icon-Slider)
+<p align="center">
+<img src="assets/06-icon-slider.png" width="600" alt="PERSONALIZATION - C: Limited control over Android app icons; A: Develop a dedicated icon customization tool"><br>
+<a href="https://github.com/slider60213/Icon-Slider"><img src="assets/06-icon-slider-result.png" width="600" alt="R: Icon Slider - Icon Slider repository"></a>
+</p>
 
 ## OTHER PROJECTS
 
