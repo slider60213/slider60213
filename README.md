@@ -2,15 +2,13 @@
 
 **Scientific Computing · Software Engineering · AI-Assisted Product Development · Gamer**
 
-Created to document legacy CFD modernization (00-03), this GitHub account began with Obsidian-synced research notes and grew into a portfolio of cross-platform tools and AI-assisted development.
+Originally created for laboratory CFD modernization, this account is now home to the Slider series, a collection of personal products built and refined out of genuine interest.
 
-[LinkedIn](https://www.linkedin.com/in/yihsuan-huang-923a05310/) · First author: [A novel rigid-fluid method for landslide tsunami modeling](https://doi.org/10.1063/5.0235710), *Physics of Fluids* (2024, published as Yi-Xuan Huang).
+[LinkedIn](https://www.linkedin.com/in/yihsuan-huang-923a05310/)
 
-# BUOY-WAVE INTERACTION
+<p align="center"><img src="assets/home/cfd-journey.gif" width="1000" alt="Three independent numerical simulations: Guishan Island landslide tsunami, buoy-wave interaction, and Guandu Bridge local scour"></p>
 
-<p align="center"><img src="assets/home/buoy-wave-interaction.gif" width="1000" alt="Animated numerical simulation of buoy and wave interaction"></p>
-
-3D fluid–structure interaction simulation. [Research notes](https://github.com/slider60213/Truchas-notes-auto-sync-Public-)
+Guishan Island landslide tsunami · Buoy-wave interaction · Guandu Bridge local scour
 
 # SLIDER SERIES
 
@@ -18,19 +16,19 @@ Created to document legacy CFD modernization (00-03), this GitHub account began 
 <tr>
 <td width="33%" align="center" valign="top">
 <h3>Truchas Slider</h3>
-<img src="assets/home/truchas-slider-meshviewer.jpg" width="182" alt="Truchas Slider Android MeshViewer 3D mesh and interactive guide">
-<p>CFD case setup, mesh inspection and 3D results.</p>
+<img src="assets/home/truchas-slider-tsunami-stone.png" width="180" alt="Truchas Slider Android tsunami-stone simulation Results view">
+<p>CFD setup, real-time simulation and 3D results.</p>
 <p><a href="https://github.com/slider60213/Truchas-Slider">Project</a> · <a href="https://github.com/slider60213/Truchas-Slider/releases/latest">Latest release</a></p>
 </td>
 <td width="33%" align="center" valign="top">
 <h3>Price Slider</h3>
-<img src="assets/home/price-slider-home.png" width="186" alt="Price Slider home screen, daily budget and purchase records">
+<img src="assets/home/price-slider-2.0.13-compare.png" width="168" alt="Price Slider 2.0.13 product comparison with demonstration records">
 <p>Purchase tracking, budgeting and unit-price comparison.</p>
 <p><a href="https://github.com/slider60213/PriceSlider">Project</a> · <a href="https://slider60213.github.io/PriceSlider/">Web app</a> · <a href="https://github.com/slider60213/PriceSlider/releases/latest">Latest APK</a></p>
 </td>
 <td width="33%" align="center" valign="top">
 <h3>Icon Slider</h3>
-<img src="assets/home/icon-slider-preview.png" width="199" alt="Icon Slider live home-screen preview with app icon color and size controls">
+<img src="assets/home/icon-slider-preview.png" width="197" alt="Icon Slider live home-screen preview with app icon color and size controls">
 <p>Android icon customization with live home-screen preview.</p>
 <p><a href="https://github.com/slider60213/Icon-Slider">Project</a> · <a href="https://github.com/slider60213/Icon-Slider/releases/latest">Latest APK</a></p>
 </td>
