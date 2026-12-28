@@ -1,0 +1,68 @@
+[
+  {
+    "id": "01-legacy-modernization",
+    "title": "LEGACY MODERNIZATION",
+    "c": "Lab-only Lahey Fortran & legacy libraries",
+    "a": "Rebuild dependencies in WSL + LXD",
+    "r": "Truchas 2.0.0 on modern PCs",
+    "link": "https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Truchas-WSL",
+    "label": "Historical WSL/LXD release",
+    "accent": "#315F8E",
+    "light": "#E9F0F8"
+  },
+  {
+    "id": "02-user-accessibility",
+    "title": "USER ACCESSIBILITY",
+    "c": "Complex installation and simulation workflows",
+    "a": "Build an integrated graphical interface",
+    "r": "First Truchas Slider",
+    "link": "https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Trucahs_Slider",
+    "label": "Original GUI release",
+    "accent": "#315F8E",
+    "light": "#E9F0F8"
+  },
+  {
+    "id": "03-source-modernization",
+    "title": "SOURCE CODE MODERNIZATION",
+    "c": "Research still relied on 32-bit Truchas 2.5.3",
+    "a": "Migrate and verify editable, recompilable code",
+    "r": "64-bit Truchas 2.5.3",
+    "link": "https://github.com/slider60213/Truchas-Lab/tree/main/2.5.3",
+    "label": "Truchas 2.5.3 research documentation",
+    "accent": "#315F8E",
+    "light": "#E9F0F8"
+  },
+  {
+    "id": "04-ai-adaptation",
+    "title": "AI-DRIVEN ADAPTATION",
+    "c": "AI outpaced six months of manual work",
+    "a": "Adopt AI-assisted solver & product engineering",
+    "r": "LANL MS3 + next-generation Truchas Slider",
+    "link": "https://github.com/slider60213/Truchas-Slider",
+    "label": "Truchas Slider repository",
+    "accent": "#B66C13",
+    "light": "#FFF2D9"
+  },
+  {
+    "id": "05-price-slider",
+    "title": "SMARTER SPENDING",
+    "c": "Price comparison and spending were fragmented",
+    "a": "Design an integrated tracking & comparison app",
+    "r": "Price Slider",
+    "link": "https://github.com/slider60213/PriceSlider",
+    "label": "Price Slider repository",
+    "accent": "#126754",
+    "light": "#E1F1EA"
+  },
+  {
+    "id": "06-icon-slider",
+    "title": "PERSONALIZATION",
+    "c": "Limited control over Android app icons",
+    "a": "Develop a dedicated icon customization tool",
+    "r": "Icon Slider",
+    "link": "https://github.com/slider60213/Icon-Slider",
+    "label": "Icon Slider repository",
+    "accent": "#475569",
+    "light": "#E8EDF3"
+  }
+]
