@@ -6,8 +6,9 @@ $cards=Get-Content -LiteralPath (Join-Path $PSScriptRoot 'cards.json') -Raw -Enc
 $assets=Join-Path $root 'assets'
 function B([string]$c){[Drawing.SolidBrush]::new([Drawing.ColorTranslator]::FromHtml($c))}
 function NewCanvas([int]$h){
-  $bmp=[Drawing.Bitmap]::new(1100,$h,[Drawing.Imaging.PixelFormat]::Format32bppArgb)
+  $bmp=[Drawing.Bitmap]::new(2200,($h*2),[Drawing.Imaging.PixelFormat]::Format32bppArgb)
   $g=[Drawing.Graphics]::FromImage($bmp)
+  $g.ScaleTransform(2.0,2.0)
   $g.SmoothingMode=[Drawing.Drawing2D.SmoothingMode]::AntiAlias
   $g.TextRenderingHint=[Drawing.Text.TextRenderingHint]::AntiAliasGridFit
   $g.Clear([Drawing.Color]::Transparent)
@@ -52,7 +53,7 @@ foreach($mode in @('light','dark')){
     $n=[int]$card.id.Substring(0,2)
     $accent=if($n -eq 4){$t.amber}else{$t.blue}
     $result=if($n -eq 4){$t.amberFill}else{$t.blueFill}
-    $leading=if($n -gt 1){36}else{0}
+    $leading=if($n -gt 0){36}else{0}
     $canvas=NewCanvas (188+$leading);$bmp=$canvas[0];$g=$canvas[1]
     if($leading){Arrow $g 3 33 $t.arrow}
     $y=4+$leading
@@ -64,7 +65,7 @@ foreach($mode in @('light','dark')){
     Rounded $g 3 $ay 1094 67 12 $t.surface $t.border
     T $g 'A' 23 ($ay+3) 56 61 37 $t.muted $true $true
     T $g $card.a 92 ($ay+3) 982 61 33 $t.ink
-    $name=$card.id+'-'+$mode+'.png'
+    $name=$card.id+'-'+$mode+'-2x.png'
     $bmp.Save((Join-Path $assets $name),[Drawing.Imaging.ImageFormat]::Png);$g.Dispose();$bmp.Dispose()
     $canvas=NewCanvas 78;$bmp=$canvas[0];$g=$canvas[1]
     Rounded $g 3 3 1094 72 12 $result $accent
@@ -72,6 +73,6 @@ foreach($mode in @('light','dark')){
     T $g $card.r 92 6 918 66 33 $accent $true
     $pen=[Drawing.Pen]::new([Drawing.ColorTranslator]::FromHtml($accent),3)
     $g.DrawLine($pen,1043,50,1064,29);$g.DrawLine($pen,1049,29,1064,29);$g.DrawLine($pen,1064,29,1064,44);$pen.Dispose()
-    $bmp.Save((Join-Path $assets ($card.id+'-result-'+$mode+'.png')),[Drawing.Imaging.ImageFormat]::Png);$g.Dispose();$bmp.Dispose()
+    $bmp.Save((Join-Path $assets ($card.id+'-result-'+$mode+'-2x.png')),[Drawing.Imaging.ImageFormat]::Png);$g.Dispose();$bmp.Dispose()
   }
 }

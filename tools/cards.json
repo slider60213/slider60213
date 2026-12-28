@@ -1,5 +1,16 @@
 [
   {
+    "id": "00-project-origins",
+    "title": "PROJECT ORIGINS",
+    "c": "Need to document the modernization work (01-03)",
+    "a": "Learn GitHub and Obsidian to track progress",
+    "r": "Public Truchas development notes",
+    "link": "https://github.com/slider60213/Truchas-notes-auto-sync-Public-",
+    "label": "Obsidian-synced research notes",
+    "accent": "#315F8E",
+    "light": "#E9F0F8"
+  },
+  {
     "id": "01-legacy-modernization",
     "title": "LEGACY MODERNIZATION",
     "c": "Lab-only Lahey Fortran & legacy libraries",
@@ -35,7 +46,7 @@
   {
     "id": "04-ai-adaptation",
     "title": "AI-DRIVEN ADAPTATION",
-    "c": "AI outpaced six months of manual work (01-03)",
+    "c": "AI outpaced six months of manual work (00-03)",
     "a": "Adopt AI-assisted solver and product development",
     "r": "LANL MS3 + new Truchas Slider",
     "link": "https://github.com/slider60213/Truchas-Slider",
