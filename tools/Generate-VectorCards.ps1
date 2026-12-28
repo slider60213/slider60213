@@ -15,39 +15,40 @@ foreach($mode in @('light','dark')){
     $accent=if($n -eq 4){$t.amber}else{$t.blue}
     $result=if($n -eq 4){$t.amberFill}else{$t.blueFill}
     $rborder=if($n -eq 4){$t.amberBorder}else{$t.blueBorder}
-    $leading=if($n -gt 0){36}else{0}
-    $h=188+$leading;$y=4+$leading;$ay=$y+112
+    $leading=if($n -gt 0){28}else{0}
+    $h=135+$leading;$y=3+$leading;$ay=$y+79
     $title=E ($card.id.Substring(0,2)+'  '+$card.title);$c=E $card.c;$a=E $card.a;$r=E $card.r
-    $arrow=if($leading){'<path d="M550 3 V25 M541 17 L550 27 L559 17" stroke="'+$t.arrow+'" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'}else{''}
+   $arrow=if($leading){'<path d="M550 3 V19 M542 13 L550 21 L558 13" stroke="'+$t.arrow+'" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'}else{''}
     $font='system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif'
     $svg=@"
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="$h" viewBox="0 0 1100 $h" role="img" aria-label="$title">
-  $arrow
+ $arrow
   <g shape-rendering="geometricPrecision" stroke-width="1.8">
-    <rect x="3" y="$y" width="1094" height="103" rx="8" fill="$($t.surface)" stroke="$($t.border)"/>
-    <rect x="3" y="$ay" width="1094" height="67" rx="8" fill="$($t.surface)" stroke="$($t.border)"/>
+    <rect x="3" y="$y" width="1094" height="128" rx="10" fill="$($t.surface)" stroke="$($t.border)"/>
+    <path d="M22 $($y+42) H1078 M22 $($y+83) H1078" stroke="$($t.border)" opacity="0.55" stroke-width="1"/>
   </g>
   <g font-family="$font" text-rendering="geometricPrecision">
-    <text x="28" y="$($y+34)" font-size="27" font-weight="700" fill="$($t.ink)">$title</text>
-    <text x="51" y="$($y+80)" font-size="37" text-anchor="middle" font-weight="700" fill="$($t.muted)">C</text>
-    <text x="92" y="$($y+80)" font-size="33" font-weight="500" fill="$($t.ink)">$c</text>
-    <text x="51" y="$($ay+45)" font-size="37" text-anchor="middle" font-weight="700" fill="$($t.muted)">A</text>
-    <text x="92" y="$($ay+45)" font-size="33" font-weight="500" fill="$($t.ink)">$a</text>
+    <text x="24" y="$($y+29)" font-size="24" font-weight="700" fill="$($t.ink)">$title</text>
+    <text x="45" y="$($y+70)" font-size="26" text-anchor="middle" font-weight="700" fill="$($t.muted)">C</text>
+    <text x="82" y="$($y+70)" font-size="25" font-weight="400" fill="$($t.ink)">$c</text>
+    <text x="45" y="$($y+110)" font-size="26" text-anchor="middle" font-weight="700" fill="$($t.muted)">A</text>
+    <text x="82" y="$($y+110)" font-size="25" font-weight="400" fill="$($t.ink)">$a</text>
   </g>
 </svg>
 "@
     $rsvg=@"
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="78" viewBox="0 0 1100 78" role="img" aria-label="$r">
-  <rect x="3" y="3" width="1094" height="72" rx="8" stroke="$rborder" fill="$result" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="55" viewBox="0 0 1100 55" role="img" aria-label="$r">
+  <rect x="3" y="3" width="1094" height="49" rx="10" stroke="$rborder" fill="$result" stroke-width="2"/>
   <g font-family="$font" font-weight="700" fill="$accent" text-rendering="geometricPrecision">
-    <text x="51" y="52" font-size="37" text-anchor="middle">R</text>
-    <text x="92" y="52" font-size="33">$r</text>
+    <text x="45" y="36" font-size="26" text-anchor="middle">R</text>
+    <text x="82" y="36" font-size="25">$r</text>
   </g>
-  <path d="M1043 50 L1064 29 M1049 29 H1064 V44" stroke="$accent" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M1046 35 L1063 18 M1051 18 H1063 V30" stroke="$accent" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>
 "@
-    [IO.File]::WriteAllText((Join-Path $assets ($card.id+'-'+$mode+'.svg')),$svg,$utf8)
-    [IO.File]::WriteAllText((Join-Path $assets ($card.id+'-result-'+$mode+'.svg')),$rsvg,$utf8)
+    $svg=[regex]::Replace($svg,'(?m)^\s+$','')
+    [IO.File]::WriteAllText((Join-Path $assets ($card.id+'-'+$mode+ '-compact.svg')),$svg,$utf8)
+    [IO.File]::WriteAllText((Join-Path $assets ($card.id+'-result-'+$mode+ '-compact.svg')),$rsvg,$utf8)
     [void][xml]$svg;[void][xml]$rsvg
   }
 }
