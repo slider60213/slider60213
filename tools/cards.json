@@ -2,7 +2,7 @@
   {
     "id": "00-project-origins",
     "title": "PROJECT ORIGINS",
-    "c": "Need to document the modernization work (01-03)",
+    "c": "Need to document the modernization work (01-04)",
     "a": "Learn GitHub and Obsidian to track progress",
     "r": "Public Truchas development notes",
     "link": "https://github.com/slider60213/Truchas-notes-auto-sync-Public-",
@@ -33,7 +33,18 @@
     "light": "#E9F0F8"
   },
   {
-    "id": "03-source-modernization",
+    "id": "03-agent-workflows",
+    "title": "AGENT WORKFLOWS",
+    "c": "Modernized CFD lacked AI-agent workflows",
+    "a": "Learn LangGraph and build an AI Agent",
+    "r": "Truchas-WSL AGENT (LangGraph)",
+    "link": "https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Truchas-WSL-agent",
+    "label": "Historical LangGraph Agent release",
+    "accent": "#315F8E",
+    "light": "#E9F0F8"
+  },
+  {
+    "id": "04-source-modernization",
     "title": "SOURCE CODE MODERNIZATION",
     "c": "Lab relied on 32-bit Truchas 2.5.3",
     "a": "Migrate, compile and verify editable code",
@@ -44,9 +55,9 @@
     "light": "#E9F0F8"
   },
   {
-    "id": "04-ai-adaptation",
+    "id": "05-ai-adaptation",
     "title": "AI-DRIVEN ADAPTATION",
-    "c": "AI outpaced six months of manual work (00-03)",
+    "c": "AI outpaced six months of development (00-04)",
     "a": "Adopt AI-assisted solver and product development",
     "r": "LANL MS3 + new Truchas Slider",
     "link": "https://github.com/slider60213/Truchas-Slider",

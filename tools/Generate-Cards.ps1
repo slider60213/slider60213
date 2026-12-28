@@ -51,8 +51,8 @@ foreach($mode in @('light','dark')){
   $t=$themes[$mode]
   foreach($card in $cards){
     $n=[int]$card.id.Substring(0,2)
-    $accent=if($n -eq 4){$t.amber}else{$t.blue}
-    $result=if($n -eq 4){$t.amberFill}else{$t.blueFill}
+    $accent=if($n -eq 5){$t.amber}else{$t.blue}
+    $result=if($n -eq 5){$t.amberFill}else{$t.blueFill}
     $leading=if($n -gt 0){36}else{0}
     $canvas=NewCanvas (188+$leading);$bmp=$canvas[0];$g=$canvas[1]
     if($leading){Arrow $g 3 33 $t.arrow}

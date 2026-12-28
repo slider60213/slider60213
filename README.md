@@ -13,8 +13,8 @@ Each result revealed a new challenge.
 **C** = Challenge · **A** = Action · **R** = Result (select to open repository or release)
 
 <table width="100%">
-<tr><td colspan="2" width="1000"><strong>00. PROJECT ORIGINS</strong></td></tr>
-<tr><td width="50" align="center"><strong>C</strong></td><td width="950">Need to document the modernization work (01-03)</td></tr>
+<tr><td colspan="2" width="1000"><img src="assets/car-headers/00-project-origins.svg" width="400" alt="00. PROJECT ORIGINS"></td></tr>
+<tr><td width="50" align="center"><strong>C</strong></td><td width="950">Need to document the modernization work (01-04)</td></tr>
 <tr><td align="center"><strong>A</strong></td><td>Learn GitHub and Obsidian to track progress</td></tr>
 <tr><td align="center"><strong>R</strong></td><td><strong><a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-">Public Truchas development notes &#8599;</a></strong></td></tr>
 </table>
@@ -22,7 +22,7 @@ Each result revealed a new challenge.
 <p align="center">&#8595;</p>
 
 <table width="100%">
-<tr><td colspan="2" width="1000"><strong>01. LEGACY MODERNIZATION</strong></td></tr>
+<tr><td colspan="2" width="1000"><img src="assets/car-headers/01-legacy-modernization.svg" width="400" alt="01. LEGACY MODERNIZATION"></td></tr>
 <tr><td width="50" align="center"><strong>C</strong></td><td width="950">Lab-only Lahey Fortran &amp; legacy libraries</td></tr>
 <tr><td align="center"><strong>A</strong></td><td>Rebuild dependencies in WSL + LXD</td></tr>
 <tr><td align="center"><strong>R</strong></td><td><strong><a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Truchas-WSL">Truchas 2.0.0 on modern PCs &#8599;</a></strong></td></tr>
@@ -31,7 +31,7 @@ Each result revealed a new challenge.
 <p align="center">&#8595;</p>
 
 <table width="100%">
-<tr><td colspan="2" width="1000"><strong>02. USER ACCESSIBILITY</strong></td></tr>
+<tr><td colspan="2" width="1000"><img src="assets/car-headers/02-user-accessibility.svg" width="400" alt="02. USER ACCESSIBILITY"></td></tr>
 <tr><td width="50" align="center"><strong>C</strong></td><td width="950">Complex WSL + LXD setup and operation</td></tr>
 <tr><td align="center"><strong>A</strong></td><td>Build an integrated graphical interface</td></tr>
 <tr><td align="center"><strong>R</strong></td><td><strong><a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Trucahs_Slider">First Truchas Slider &#8599;</a></strong></td></tr>
@@ -40,7 +40,16 @@ Each result revealed a new challenge.
 <p align="center">&#8595;</p>
 
 <table width="100%">
-<tr><td colspan="2" width="1000"><strong>03. SOURCE CODE MODERNIZATION</strong></td></tr>
+<tr><td colspan="2" width="1000"><img src="assets/car-headers/03-agent-workflows.svg" width="400" alt="03. AGENT WORKFLOWS"></td></tr>
+<tr><td width="50" align="center"><strong>C</strong></td><td width="950">Modernized CFD lacked AI-agent workflows</td></tr>
+<tr><td align="center"><strong>A</strong></td><td>Learn LangGraph and build an AI Agent</td></tr>
+<tr><td align="center"><strong>R</strong></td><td><strong><a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Truchas-WSL-agent">Truchas-WSL AGENT (LangGraph) &#8599;</a></strong></td></tr>
+</table>
+
+<p align="center">&#8595;</p>
+
+<table width="100%">
+<tr><td colspan="2" width="1000"><img src="assets/car-headers/04-source-modernization.svg" width="400" alt="04. SOURCE CODE MODERNIZATION"></td></tr>
 <tr><td width="50" align="center"><strong>C</strong></td><td width="950">Lab relied on 32-bit Truchas 2.5.3</td></tr>
 <tr><td align="center"><strong>A</strong></td><td>Migrate, compile and verify editable code</td></tr>
 <tr><td align="center"><strong>R</strong></td><td><strong><a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Truchas-WSL-LXD">64-bit Truchas 2.5.3 &#8599;</a></strong></td></tr>
@@ -49,8 +58,8 @@ Each result revealed a new challenge.
 <p align="center">&#8595;</p>
 
 <table width="100%">
-<tr><td colspan="2" width="1000"><strong>04. AI-DRIVEN ADAPTATION</strong></td></tr>
-<tr><td width="50" align="center"><strong>C</strong></td><td width="950">AI outpaced six months of manual work (00-03)</td></tr>
+<tr><td colspan="2" width="1000"><img src="assets/car-headers/05-ai-adaptation.svg" width="400" alt="05. AI-DRIVEN ADAPTATION"></td></tr>
+<tr><td width="50" align="center"><strong>C</strong></td><td width="950">AI outpaced six months of development (00-04)</td></tr>
 <tr><td align="center"><strong>A</strong></td><td>Adopt AI-assisted solver and product development</td></tr>
 <tr><td align="center"><strong>R</strong></td><td><strong><a href="https://github.com/slider60213/Truchas-Slider">LANL MS3 + new Truchas Slider &#8599;</a></strong></td></tr>
 </table>

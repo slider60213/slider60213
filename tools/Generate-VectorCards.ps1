@@ -12,9 +12,9 @@ foreach($mode in @('light','dark')){
   $t=$themes[$mode]
   foreach($card in $cards){
     $n=[int]$card.id.Substring(0,2)
-    $accent=if($n -eq 4){$t.amber}else{$t.blue}
-    $result=if($n -eq 4){$t.amberFill}else{$t.blueFill}
-    $rborder=if($n -eq 4){$t.amberBorder}else{$t.blueBorder}
+    $accent=if($n -eq 5){$t.amber}else{$t.blue}
+    $result=if($n -eq 5){$t.amberFill}else{$t.blueFill}
+    $rborder=if($n -eq 5){$t.amberBorder}else{$t.blueBorder}
     $leading=if($n -gt 0){28}else{0}
     $h=135+$leading;$y=3+$leading;$ay=$y+79
     $title=E ($card.id.Substring(0,2)+'. '+$card.title);$c=E $card.c;$a=E $card.a;$r=E $card.r
