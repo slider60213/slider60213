@@ -12,7 +12,7 @@
 
 #### **C** = Challenge · **A** = Action · **R** = Result (select to open repository or release)
 
-### Truchas 2.0.0 and 2.5.3 are laboratory solver versions, not Slider app releases. The first migration made 2.0.0 portable. The second made 2.5.3 editable and recompilable in 64-bit.
+### Truchas 2.0.0 and 2.5.3 are laboratory solver versions, not Slider app releases. The first migration made 2.0.0 portable. The second made 2.5.3 editable and recompilable in 64-bit. The 2.5.3 release documents the LXD environment; research source code is not publicly distributed there.
 
 <p align="center">
 <picture><img src="assets/01-legacy-modernization.png" width="1000" alt="LEGACY MODERNIZATION - C: Lab-only Lahey Fortran &amp; legacy libraries; A: Rebuild dependencies in WSL + LXD"></picture><br>
@@ -20,17 +20,17 @@
 </p>
 
 <p align="center">
-<picture><img src="assets/02-user-accessibility.png" width="1000" alt="USER ACCESSIBILITY - C: Complex setup and simulation workflows; A: Build an integrated graphical interface"></picture><br>
+<picture><img src="assets/02-user-accessibility.png" width="1000" alt="USER ACCESSIBILITY - C: Complex WSL + LXD setup and operation; A: Build an integrated graphical interface"></picture><br>
 <a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Trucahs_Slider"><img src="assets/02-user-accessibility-result.png" width="1000" alt="R: First Truchas Slider - Original GUI release"></a>
 </p>
 
 <p align="center">
 <picture><img src="assets/03-source-modernization.png" width="1000" alt="SOURCE CODE MODERNIZATION - C: Lab relied on 32-bit Truchas 2.5.3; A: Migrate, compile and verify editable code"></picture><br>
-<a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-#development-journey-2026"><img src="assets/03-source-modernization-result.png" width="1000" alt="R: 64-bit Truchas 2.5.3 - Documented 2.5.3 migration"></a>
+<a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Truchas-WSL-LXD"><img src="assets/03-source-modernization-result.png" width="1000" alt="R: 64-bit Truchas 2.5.3 - Historical 2.5.3 container release"></a>
 </p>
 
 <p align="center">
-<picture><img src="assets/04-ai-adaptation.png" width="1000" alt="AI-DRIVEN ADAPTATION - C: AI outpaced six months of manual work; A: Adopt AI-assisted solver and product development"></picture><br>
+<picture><img src="assets/04-ai-adaptation.png" width="1000" alt="AI-DRIVEN ADAPTATION - C: AI outpaced six months of manual work (01-03); A: Adopt AI-assisted solver and product development"></picture><br>
 <a href="https://github.com/slider60213/Truchas-Slider"><img src="assets/04-ai-adaptation-result.png" width="1000" alt="R: LANL MS3 + new Truchas Slider - Truchas Slider repository"></a>
 </p>
 
@@ -43,5 +43,10 @@
 - [Icon Slider](https://github.com/slider60213/Icon-Slider)
 
 ## OTHER PROJECTS
+
+- [MATLAB GMV Plotter](https://github.com/slider60213/Truchas-Lab/releases/tag/GMV_PLOTTER)
+- [Truchas Research Notes](https://github.com/slider60213/Truchas-notes-auto-sync-Public-)
+
+## GAMES
 
 [Game Development Practice](https://github.com/slider60213/game-development-practice) · [Slay the Spire 2 Mod Customization](https://github.com/slider60213/Slay-The-Spire-2-Mods-My-favorite-) (original mod creators credited in the repository).

@@ -13,7 +13,7 @@
   {
     "id": "02-user-accessibility",
     "title": "USER ACCESSIBILITY",
-    "c": "Complex setup and simulation workflows",
+    "c": "Complex WSL + LXD setup and operation",
     "a": "Build an integrated graphical interface",
     "r": "First Truchas Slider",
     "link": "https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Trucahs_Slider",
@@ -27,15 +27,15 @@
     "c": "Lab relied on 32-bit Truchas 2.5.3",
     "a": "Migrate, compile and verify editable code",
     "r": "64-bit Truchas 2.5.3",
-    "link": "https://github.com/slider60213/Truchas-notes-auto-sync-Public-#development-journey-2026",
-    "label": "Documented 2.5.3 migration",
+    "link": "https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Truchas-WSL-LXD",
+    "label": "Historical 2.5.3 container release",
     "accent": "#315F8E",
     "light": "#E9F0F8"
   },
   {
     "id": "04-ai-adaptation",
     "title": "AI-DRIVEN ADAPTATION",
-    "c": "AI outpaced six months of manual work",
+    "c": "AI outpaced six months of manual work (01-03)",
     "a": "Adopt AI-assisted solver and product development",
     "r": "LANL MS3 + new Truchas Slider",
     "link": "https://github.com/slider60213/Truchas-Slider",
