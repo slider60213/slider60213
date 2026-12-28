@@ -1,12 +1,10 @@
-# YI-HSUAN HUANG / YI-XUAN HUANG (SHANE)
-
-**Scientific Computing · Software Engineering · AI-Assisted Product Development · Gamer**
+# ABOUT THIS ACCOUNT
 
 Originally created for laboratory CFD modernization, this account is now home to the Slider series, a collection of personal products built and refined out of genuine interest.
 
-<p align="center"><img src="assets/home/cfd-journey-v2.gif" width="1000" alt="Three independent numerical simulations: Guishan Island landslide tsunami, buoy-wave interaction, and Guandu Bridge local scour"></p>
+<p align="center"><img src="assets/home/truchas-slider-showcase.gif" width="1000" alt="Truchas Slider Web and Android demonstration: 3D flow visualization and tsunami-stone setup and simulation"></p>
 
-Guishan Island landslide tsunami · Buoy-wave interaction · Guandu Bridge local scour
+Truchas Slider Web and Android demonstration. [Full demos](https://github.com/slider60213/Truchas-Slider#示範影片)
 
 # FROM LEGACY SYSTEMS TO AI ENGINEERING
 
@@ -17,24 +15,16 @@ Each result revealed a new challenge.
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/00-project-origins-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/00-project-origins-light-compact.svg"><img src="assets/00-project-origins-light-compact.svg" width="1000" alt="PROJECT ORIGINS - C: Need to document the modernization work (01-03); A: Learn GitHub and Obsidian to track progress"></picture><br>
 <a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/00-project-origins-result-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/00-project-origins-result-light-compact.svg"><img src="assets/00-project-origins-result-light-compact.svg" width="1000" alt="R: Public Truchas development notes - Obsidian-synced repository"></picture></a>
-</p>
-
-<p align="center">
+<br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/01-legacy-modernization-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/01-legacy-modernization-light-compact.svg"><img src="assets/01-legacy-modernization-light-compact.svg" width="1000" alt="LEGACY MODERNIZATION - C: Lab-only Lahey Fortran &amp; legacy libraries; A: Rebuild dependencies in WSL + LXD"></picture><br>
 <a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Truchas-WSL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/01-legacy-modernization-result-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/01-legacy-modernization-result-light-compact.svg"><img src="assets/01-legacy-modernization-result-light-compact.svg" width="1000" alt="R: Truchas 2.0.0 on modern PCs - Historical WSL/LXD release"></picture></a>
-</p>
-
-<p align="center">
+<br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/02-user-accessibility-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/02-user-accessibility-light-compact.svg"><img src="assets/02-user-accessibility-light-compact.svg" width="1000" alt="USER ACCESSIBILITY - C: Complex WSL + LXD setup and operation; A: Build an integrated graphical interface"></picture><br>
 <a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Trucahs_Slider"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/02-user-accessibility-result-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/02-user-accessibility-result-light-compact.svg"><img src="assets/02-user-accessibility-result-light-compact.svg" width="1000" alt="R: First Truchas Slider - Original GUI release"></picture></a>
-</p>
-
-<p align="center">
+<br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/03-source-modernization-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/03-source-modernization-light-compact.svg"><img src="assets/03-source-modernization-light-compact.svg" width="1000" alt="SOURCE CODE MODERNIZATION - C: Lab relied on 32-bit Truchas 2.5.3; A: Migrate, compile and verify editable code"></picture><br>
 <a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-/releases/tag/Truchas-WSL-LXD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/03-source-modernization-result-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/03-source-modernization-result-light-compact.svg"><img src="assets/03-source-modernization-result-light-compact.svg" width="1000" alt="R: 64-bit Truchas 2.5.3 - Historical 2.5.3 container release"></picture></a>
-</p>
-
-<p align="center">
+<br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/04-ai-adaptation-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/04-ai-adaptation-light-compact.svg"><img src="assets/04-ai-adaptation-light-compact.svg" width="1000" alt="AI-DRIVEN ADAPTATION - C: AI outpaced six months of manual work (00-03); A: Adopt AI-assisted solver and product development"></picture><br>
 <a href="https://github.com/slider60213/Truchas-Slider"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/04-ai-adaptation-result-dark-compact.svg"><source media="(prefers-color-scheme: light)" srcset="assets/04-ai-adaptation-result-light-compact.svg"><img src="assets/04-ai-adaptation-result-light-compact.svg" width="1000" alt="R: LANL MS3 + new Truchas Slider - Truchas Slider repository"></picture></a>
 </p>
@@ -74,9 +64,9 @@ LANL MS3 integrates the latest LANL Truchas solver with the laboratory's existin
 
 - [Game Development Practice](https://github.com/slider60213/game-development-practice)
 
-<p align="center"><a href="https://github.com/slider60213/Slay-The-Spire-2-Mods-My-favorite-"><img src="assets/home/slay-the-spire2-mod-customization.png" width="1000" alt="Slay the Spire 2 custom Undo and Redo sound effects; gameplay context and original mod credit"></a></p>
+<p align="center"><a href="https://github.com/slider60213/Slay-The-Spire-2-Mods-My-favorite-"><img src="assets/home/slay-the-spire2-mod-combat-v2.png" width="1000" alt="Original Undo/Redo mod combat preview and custom sound-effects modification"></a></p>
 
-- [Slay the Spire 2 Mod Customization](https://github.com/slider60213/Slay-The-Spire-2-Mods-My-favorite-) (original mod creators credited in the repository).
+- [Slay the Spire 2 Mod Customization](https://github.com/slider60213/Slay-The-Spire-2-Mods-My-favorite-) ([original combat preview by luojiesi](https://raw.githubusercontent.com/luojiesi/SLS2Mods/master/nexus_packages/workshop/UndoAndRedo/preview.png); sound effects are the customized feature).
 
 # OTHER PROJECTS
 
