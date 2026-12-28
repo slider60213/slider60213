@@ -2,7 +2,7 @@
 
 **Scientific Computing · Software Engineering · AI-Assisted Product Development · Gamer**
 
-### Created to document legacy CFD modernization (01-03), this GitHub account began with Obsidian-synced research notes and grew into a portfolio of cross-platform tools and AI-assisted development.
+### Created to document legacy CFD modernization (00-03), this GitHub account began with Obsidian-synced research notes and grew into a portfolio of cross-platform tools and AI-assisted development.
 
 [LinkedIn](https://www.linkedin.com/in/yihsuan-huang-923a05310/) · [Research Publication](https://doi.org/10.1063/5.0235710)
 
