@@ -17,7 +17,7 @@ function Rounded($g,[int]$x,[int]$y,[int]$w,[int]$h,[int]$r,[string]$fill,[strin
   $path=[Drawing.Drawing2D.GraphicsPath]::new();$d=2*$r
   $path.AddArc($x,$y,$d,$d,180,90);$path.AddArc(($x+$w-$d),$y,$d,$d,270,90)
   $path.AddArc(($x+$w-$d),($y+$h-$d),$d,$d,0,90);$path.AddArc($x,($y+$h-$d),$d,$d,90,90);$path.CloseFigure()
-  $brush=B $fill;$pen=[Drawing.Pen]::new([Drawing.ColorTranslator]::FromHtml($border),3)
+  $brush=B $fill;$pen=[Drawing.Pen]::new([Drawing.ColorTranslator]::FromHtml($border),1.6)
   $g.FillPath($brush,$path);$g.DrawPath($pen,$path);$brush.Dispose();$pen.Dispose();$path.Dispose()
 }
 function T($g,[string]$s,[single]$x,[single]$y,[single]$w,[single]$h,[int]$size,[string]$color,[bool]$bold=$false,[bool]$center=$false){
@@ -34,36 +34,44 @@ function T($g,[string]$s,[single]$x,[single]$y,[single]$w,[single]$h,[int]$size,
   $g.DrawString($s,$font,$brush,$rect,$fmt)
   $brush.Dispose();$font.Dispose();$fmt.Dispose()
 }
-function Arrow($g,[int]$top,[int]$bottom){
-  $pen=[Drawing.Pen]::new([Drawing.ColorTranslator]::FromHtml('#8794A6'),4)
+function Arrow($g,[int]$top,[int]$bottom,[string]$color){
+  $pen=[Drawing.Pen]::new([Drawing.ColorTranslator]::FromHtml($color),3)
   $pen.StartCap=[Drawing.Drawing2D.LineCap]::Round
   $g.DrawLine($pen,550,$top,550,($bottom-8))
   $g.DrawLine($pen,539,($bottom-17),550,($bottom-5))
   $g.DrawLine($pen,561,($bottom-17),550,($bottom-5))
   $pen.Dispose()
 }
-foreach($card in $cards){
-  $n=[int]$card.id.Substring(0,2)
-  $leading=if($n -gt 1){46}else{0}
-  $canvas=NewCanvas (216+$leading);$bmp=$canvas[0];$g=$canvas[1]
-  if($leading){Arrow $g 5 40}
-  $y=6+$leading
-  Rounded $g 12 $y 1076 116 23 $card.light $card.accent
-  T $g ($card.id.Substring(0,2)+'  '+$card.title) 36 ($y+3) 1010 44 30 $card.accent $true
-  T $g 'C' 34 ($y+42) 58 67 44 $card.accent $true $true
-  T $g $card.c 108 ($y+42) 943 67 36 '#172B42'
-
-  $ay=$y+126
-  Rounded $g 12 $ay 1076 80 23 $card.light $card.accent
-  T $g 'A' 34 ($ay+4) 58 72 44 $card.accent $true $true
-  T $g $card.a 108 ($ay+4) 943 72 36 '#172B42'
-
-  $bmp.Save((Join-Path $assets ($card.id+'.png')),[Drawing.Imaging.ImageFormat]::Png);$g.Dispose();$bmp.Dispose()
-  $canvas=NewCanvas 94;$bmp=$canvas[0];$g=$canvas[1]
-  Rounded $g 12 3 1076 88 23 $card.accent $card.accent
-  T $g 'R' 34 7 58 80 44 '#FFFFFF' $true $true
-  T $g $card.r 108 7 908 80 36 '#FFFFFF' $true
-  $pen=[Drawing.Pen]::new([Drawing.Color]::White,4)
-  $g.DrawLine($pen,1030,61,1056,35);$g.DrawLine($pen,1039,35,1056,35);$g.DrawLine($pen,1056,35,1056,52);$pen.Dispose()
-  $bmp.Save((Join-Path $assets ($card.id+'-result.png')),[Drawing.Imaging.ImageFormat]::Png);$g.Dispose();$bmp.Dispose()
+$themes=@{
+  light=@{surface='#F6F8FA'; border='#D0D7DE'; ink='#24292F'; muted='#57606A'; arrow='#8C959F'; title='#24292F'; blue='#0969DA'; blueFill='#DDF4FF'; amber='#9A6700'; amberFill='#FFF8C5'}
+  dark=@{surface='#161B22'; border='#30363D'; ink='#E6EDF3'; muted='#8B949E'; arrow='#6E7681'; title='#E6EDF3'; blue='#58A6FF'; blueFill='#172B42'; amber='#E3B341'; amberFill='#302A19'}
+}
+foreach($mode in @('light','dark')){
+  $t=$themes[$mode]
+  foreach($card in $cards){
+    $n=[int]$card.id.Substring(0,2)
+    $accent=if($n -eq 4){$t.amber}else{$t.blue}
+    $result=if($n -eq 4){$t.amberFill}else{$t.blueFill}
+    $leading=if($n -gt 1){36}else{0}
+    $canvas=NewCanvas (188+$leading);$bmp=$canvas[0];$g=$canvas[1]
+    if($leading){Arrow $g 3 33 $t.arrow}
+    $y=4+$leading
+    Rounded $g 3 $y 1094 103 12 $t.surface $t.border
+    T $g ($card.id.Substring(0,2)+'  '+$card.title) 28 ($y+5) 1038 41 27 $t.title $true
+    T $g 'C' 23 ($y+43) 56 56 37 $t.muted $true $true
+    T $g $card.c 92 ($y+43) 982 56 33 $t.ink
+    $ay=$y+112
+    Rounded $g 3 $ay 1094 67 12 $t.surface $t.border
+    T $g 'A' 23 ($ay+3) 56 61 37 $t.muted $true $true
+    T $g $card.a 92 ($ay+3) 982 61 33 $t.ink
+    $name=$card.id+'-'+$mode+'.png'
+    $bmp.Save((Join-Path $assets $name),[Drawing.Imaging.ImageFormat]::Png);$g.Dispose();$bmp.Dispose()
+    $canvas=NewCanvas 78;$bmp=$canvas[0];$g=$canvas[1]
+    Rounded $g 3 3 1094 72 12 $result $accent
+    T $g 'R' 23 6 56 66 37 $accent $true $true
+    T $g $card.r 92 6 918 66 33 $accent $true
+    $pen=[Drawing.Pen]::new([Drawing.ColorTranslator]::FromHtml($accent),3)
+    $g.DrawLine($pen,1043,50,1064,29);$g.DrawLine($pen,1049,29,1064,29);$g.DrawLine($pen,1064,29,1064,44);$pen.Dispose()
+    $bmp.Save((Join-Path $assets ($card.id+'-result-'+$mode+'.png')),[Drawing.Imaging.ImageFormat]::Png);$g.Dispose();$bmp.Dispose()
+  }
 }
