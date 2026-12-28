@@ -17,7 +17,7 @@ foreach($mode in @('light','dark')){
     $rborder=if($n -eq 4){$t.amberBorder}else{$t.blueBorder}
     $leading=if($n -gt 0){28}else{0}
     $h=135+$leading;$y=3+$leading;$ay=$y+79
-    $title=E ($card.id.Substring(0,2)+'  '+$card.title);$c=E $card.c;$a=E $card.a;$r=E $card.r
+    $title=E ($card.id.Substring(0,2)+'. '+$card.title);$c=E $card.c;$a=E $card.a;$r=E $card.r
    $arrow=if($leading){'<path d="M550 3 V19 M542 13 L550 21 L558 13" stroke="'+$t.arrow+'" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'}else{''}
     $font='system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif'
     $svg=@"
