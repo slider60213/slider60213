@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="78" viewBox="0 0 1100 78" role="img" aria-label="64-bit Truchas 2.5.3">
+  <rect x="3" y="3" width="1094" height="72" rx="8" stroke="#0969DA" fill="#DDF4FF" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-weight="700" fill="#0550AE" text-rendering="geometricPrecision">
+    <text x="51" y="52" font-size="37" text-anchor="middle">R</text>
+    <text x="92" y="52" font-size="33">64-bit Truchas 2.5.3</text>
+  </g>
+  <path d="M1043 50 L1064 29 M1049 29 H1064 V44" stroke="#0550AE" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

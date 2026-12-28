@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="224" viewBox="0 0 1100 224" role="img" aria-label="02  USER ACCESSIBILITY">
+  <path d="M550 3 V25 M541 17 L550 27 L559 17" stroke="#8B949E" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g shape-rendering="geometricPrecision" stroke-width="1.8">
+    <rect x="3" y="40" width="1094" height="103" rx="8" fill="#161B22" stroke="#484F58"/>
+    <rect x="3" y="152" width="1094" height="67" rx="8" fill="#161B22" stroke="#484F58"/>
+  </g>
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" text-rendering="geometricPrecision">
+    <text x="28" y="74" font-size="27" font-weight="700" fill="#F0F6FC">02  USER ACCESSIBILITY</text>
+    <text x="51" y="120" font-size="37" text-anchor="middle" font-weight="700" fill="#B1BAC4">C</text>
+    <text x="92" y="120" font-size="33" font-weight="500" fill="#F0F6FC">Complex WSL + LXD setup and operation</text>
+    <text x="51" y="197" font-size="37" text-anchor="middle" font-weight="700" fill="#B1BAC4">A</text>
+    <text x="92" y="197" font-size="33" font-weight="500" fill="#F0F6FC">Build an integrated graphical interface</text>
+  </g>
+</svg>

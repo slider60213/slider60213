@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="224" viewBox="0 0 1100 224" role="img" aria-label="04  AI-DRIVEN ADAPTATION">
+  <path d="M550 3 V25 M541 17 L550 27 L559 17" stroke="#57606A" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g shape-rendering="geometricPrecision" stroke-width="1.8">
+    <rect x="3" y="40" width="1094" height="103" rx="8" fill="#F6F8FA" stroke="#AFB8C1"/>
+    <rect x="3" y="152" width="1094" height="67" rx="8" fill="#F6F8FA" stroke="#AFB8C1"/>
+  </g>
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" text-rendering="geometricPrecision">
+    <text x="28" y="74" font-size="27" font-weight="700" fill="#1F2328">04  AI-DRIVEN ADAPTATION</text>
+    <text x="51" y="120" font-size="37" text-anchor="middle" font-weight="700" fill="#424A53">C</text>
+    <text x="92" y="120" font-size="33" font-weight="500" fill="#1F2328">AI outpaced six months of manual work (00-03)</text>
+    <text x="51" y="197" font-size="37" text-anchor="middle" font-weight="700" fill="#424A53">A</text>
+    <text x="92" y="197" font-size="33" font-weight="500" fill="#1F2328">Adopt AI-assisted solver and product development</text>
+  </g>
+</svg>
