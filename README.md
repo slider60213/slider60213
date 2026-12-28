@@ -26,7 +26,7 @@
 
 <p align="center">
 <picture><img src="assets/03-source-modernization.png" width="1000" alt="SOURCE CODE MODERNIZATION - C: Lab relied on 32-bit Truchas 2.5.3; A: Migrate, compile and verify editable code"></picture><br>
-<a href="https://github.com/slider60213/Truchas-Lab/tree/main/2.5.3"><img src="assets/03-source-modernization-result.png" width="1000" alt="R: 64-bit Truchas 2.5.3 - Truchas 2.5.3 research documentation"></a>
+<a href="https://github.com/slider60213/Truchas-notes-auto-sync-Public-#development-journey-2026"><img src="assets/03-source-modernization-result.png" width="1000" alt="R: 64-bit Truchas 2.5.3 - Documented 2.5.3 migration"></a>
 </p>
 
 <p align="center">
